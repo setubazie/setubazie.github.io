@@ -10,7 +10,7 @@ website:
   open-graph: true
   page-navigation: false
   navbar:
-    left:    
+    left:
       - href: index.qmd
         text: Home
       - href: research.qmd
@@ -26,7 +26,7 @@ website:
         href: https://github.com/setubazie
         aria-label: GitHub
       - icon: mortarboard-fill
-        href: "https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en"    # TODO: ...
+        href: "https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en" # TODO: your Google Scholar profile URL
         aria-label: Google Scholar
       - icon: envelope-fill
         href: mailto:setubazie@gmail.com

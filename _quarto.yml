@@ -26,7 +26,6 @@ website:
         href: https://github.com/setubazie
         aria-label: GitHub
         - icon: mortarboard-fill
-        # TODO: replace with your real Google Scholar profile URL
         href: "https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en"
         aria-label: Google Scholar
         - icon: envelope-fill

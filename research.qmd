@@ -54,9 +54,9 @@ Morphology · multi-locus phylogeny · SEM
 Describing fungi that are new to science, combining colony and microscopic morphology with multi-locus phylogenetics. <!-- TODO: name the species/genera described and where they were found -->
 
 ::: {layout-ncol=2}
-![Colony morphology on different media.](images/fungal-discovery-1.png)
+![Colony morphology on different media.](images/fungal-discovery-1.png.png)
 
-![Scanning electron micrographs.](images/fungal-discovery-2.png)
+![Scanning electron micrographs.](images/fungal-discovery-2.png.png)
 :::
 :::
 

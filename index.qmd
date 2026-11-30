@@ -21,10 +21,10 @@ about:
 ---
 
 ::: {.lead-tagline}
-Microbiome scientist & bioinformatician
+Microbiome scientist
 :::
 
-I'm a microbiome scientist and bioinformatician exploring how microbial communities drive soil, plant, animal, and human health. My research spans biofumigation and sustainable soil management, beneficial and biocontrol microbes, fungal discovery, and phyllosphere microbiota transplantation. I combine wet-lab experiments with computational analysis to connect *who* is in a microbiome with *what* it does.
+I'm a microbiome scientist exploring how microbial communities drive soil, plant, animal, and human health. My research spans biofumigation and sustainable soil management, beneficial and biocontrol microbes, fungal discovery, and phyllosphere microbiota transplantation. I combine wet-lab experiments with computational analysis to connect *who* is in a microbiome with *what* it does.
 
 ## Expertise
 

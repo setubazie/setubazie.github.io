@@ -55,4 +55,4 @@ For a full list, link your Google Scholar profile at the bottom of this page.
 
 ---
 
-For a complete and up-to-date list, see my [Google Scholar profile](https://scholar.google.com/). <!-- TODO: your profile URL -->
+For a complete and up-to-date list, see my [Google Scholar profile](https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en). <!-- TODO: your profile URL -->

@@ -25,10 +25,10 @@ website:
       - icon: github
         href: https://github.com/setubazie
         aria-label: GitHub
-        - icon: mortarboard-fill
+      - icon: mortarboard-fill
         href: "https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en"
         aria-label: Google Scholar
-        - icon: envelope-fill
+      - icon: envelope-fill
         href: mailto:setubazie@gmail.com
         aria-label: Email
   page-footer:

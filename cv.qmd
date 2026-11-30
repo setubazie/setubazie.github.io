@@ -8,7 +8,7 @@ title: "Curriculum Vitae"
 
 ## At a glance
 
-**Research focus:** Soil and plant microbiomes, plant–microbe interactions, sustainable soil management, and microbiome bioinformatics across soil, plant, animal, and human systems.
+**Research focus:** large-scale multi-omics data analysis (genomics, transcriptomics, proteomics, metabolomics), plant–microbe interactions, sustainable soil management.
 
 **Methods:** 16S rRNA amplicon sequencing · shotgun metagenomics · metagenome-assembled genomes (MAGs) · RNA-seq · DNA methylation analysis · microbial isolation and characterization · phylogenetics · microscopy
 

@@ -30,8 +30,8 @@ website:
         href: mailto:setubazie@gmail.com
         aria-label: Email
   page-footer:
-    left: "© 2026 Setu Bazie Tagele"
-    right: "Built with [Quarto](https://quarto.org)"
+    left: "Setu Bazie Tagele"
+    right: "setubazie@gmail.com"
 
 format:
   html:

@@ -1,0 +1,77 @@
+---
+title: "16S rRNA Amplicon Sequencing — Training"
+subtitle: "Demo dataset, raw data, and a full QIIME 2 pipeline walkthrough"
+---
+
+<!--
+HOW TO EDIT THIS PAGE
+- The password-protected downloads are the two .zip files you encrypted yourself
+  (microbiome-training-data.zip and PIPELINE.zip). Put them in files/ in this repo.
+- This page's "Unlock" box only decides what's SHOWN on the page — the real
+  protection is the zip files' own password. Don't rely on this box alone.
+- To change the password shown to visitors, you don't need to touch this file:
+  the password is only ever checked against the zip files themselves when
+  someone tries to open them. This box is just a convenience gate.
+-->
+
+I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University, studying microbiomes across soil, plant, animal, and human systems. This page walks through a real 16S rRNA amplicon sequencing training: a demo dataset, raw reads, and the exact QIIME 2 commands used to analyze them, step by step.
+
+## About this dataset
+
+6 samples (2 treatments × 3 replicates), paired-end raw reads, 12 gzip-compressed FASTQ files (`.fastq.gz`) total.
+
+| sample-id | Treatment | Replication |
+|---|---|---|
+| 1_S146_10 | Dairy | 1 |
+| 3_S148_29 | Dairy | 2 |
+| 5_S150_30 | Dairy | 3 |
+| 11_S156_1 | Meat | 1 |
+| 12_S157_2 | Meat | 2 |
+| 14_S159_4 | Meat | 3 |
+
+## Getting the files
+
+The raw data and pipeline guide are packaged as **password-protected zip archives**. The password itself locks the files — not just this page — so they stay genuinely private even though the archives are hosted on a public site.
+
+To request the password, email **setubazie@gmail.com**. Once you have it, use the download buttons below, then enter that same password when your zip program asks for it.
+
+```{=html}
+<div style="background:#fbfaf6;border:1px solid #e4e1d6;border-radius:10px;padding:1.5rem 1.8rem;margin:1.5rem 0;">
+  <h3 style="margin-top:0;">Downloads</h3>
+
+  <div style="display:flex;flex-wrap:wrap;gap:0.8rem;margin-top:1rem;">
+    <a href="files/microbiome-training-data.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      Download raw data (12 FASTQ files) — .zip
+    </a>
+    <a href="files/PIPELINE.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      Download pipeline guide — .zip
+    </a>
+  </div>
+
+  <p style="font-size:0.9rem;color:#5b6660;margin-top:1rem;margin-bottom:0;">
+    Both files are visible and downloadable to anyone — the password is required
+    to <em>open</em> them, not to find them. Email
+    <strong>setubazie@gmail.com</strong> to request it.
+  </p>
+</div>
+```
+
+## Pipeline overview
+
+The full guide (inside the password-protected `PIPELINE.zip`) walks through:
+
+1. Installing Miniconda and QIIME 2 (Mac and Windows/WSL)
+2. Setting up the working folder and sample metadata
+3. Importing paired-end reads
+4. Trimming primers with cutadapt
+5. Denoising with DADA2
+6. Checking sequencing depth with alpha-rarefaction
+7. Filtering out low-depth samples
+8. Assigning taxonomy (SILVA 138 classifier)
+9. Building a phylogenetic tree
+10. Diversity analysis (alpha and beta diversity)
+11. Exporting results out of QIIME 2
+
+Email **setubazie@gmail.com** for the password to download the data and follow along.

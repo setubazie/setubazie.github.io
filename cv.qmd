@@ -25,7 +25,7 @@ title: "Curriculum Vitae"
 
 <!-- TODO -->
 - **Research specialist**, Prairie View A&M University, 2025-present
-- **Assistant Project Scientist**, University of California Riverside, 2023-2025
+- **Research Scholar/Assistant Project Scientist**, University of California Riverside, 2023-2025
 - **Postdoctoral researcher/Research Professor**, Kyungpook National University, 2019-2023
 
 

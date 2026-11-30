@@ -5,13 +5,12 @@ subtitle: "Demo dataset, raw data, and a full QIIME 2 pipeline walkthrough"
 
 <!--
 HOW TO EDIT THIS PAGE
-- The password-protected downloads are the two .zip files you encrypted yourself
-  (microbiome-training-data.zip and PIPELINE.zip). Put them in files/ in this repo.
-- This page's "Unlock" box only decides what's SHOWN on the page — the real
-  protection is the zip files' own password. Don't rely on this box alone.
-- To change the password shown to visitors, you don't need to touch this file:
-  the password is only ever checked against the zip files themselves when
-  someone tries to open them. This box is just a convenience gate.
+- The password-protected downloads are 7 .zip files you encrypted yourself:
+  one per sample (R1+R2 paired together) plus PIPELINE.zip. They live in
+  files/ in this repo. Each one's own password is the real protection —
+  this page just displays them, so it's safe to leave them fully visible.
+- To change the password, re-zip the files with a new one on your computer
+  and re-upload — nothing on this page needs to change.
 -->
 
 I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University, studying microbiomes across soil, plant, animal, and human systems. This page walks through a real 16S rRNA amplicon sequencing training: a demo dataset, raw reads, and the exact QIIME 2 commands used to analyze them, step by step.
@@ -37,23 +36,48 @@ To request the password, email **setubazie@gmail.com**. Once you have it, use th
 
 ```{=html}
 <div style="background:#fbfaf6;border:1px solid #e4e1d6;border-radius:10px;padding:1.5rem 1.8rem;margin:1.5rem 0;">
-  <h3 style="margin-top:0;">Downloads</h3>
+  <h3 style="margin-top:0;">Raw data — one zip per sample (R1 + R2)</h3>
 
   <div style="display:flex;flex-wrap:wrap;gap:0.8rem;margin-top:1rem;">
-    <a href="files/microbiome-training-data.zip" download
+    <a href="files/1_S146.zip" download
        style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
-      Download raw data (12 FASTQ files) — .zip
+      1_S146 (Dairy, rep 1)
     </a>
+    <a href="files/3_S148.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      3_S148 (Dairy, rep 2)
+    </a>
+    <a href="files/5_S150.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      5_S150 (Dairy, rep 3)
+    </a>
+    <a href="files/11_S156.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      11_S156 (Meat, rep 1)
+    </a>
+    <a href="files/12_S157.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      12_S157 (Meat, rep 2)
+    </a>
+    <a href="files/14_S159.zip" download
+       style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
+      14_S159 (Meat, rep 3)
+    </a>
+  </div>
+
+  <h3 style="margin-top:1.6rem;">Pipeline guide</h3>
+  <div style="margin-top:0.6rem;">
     <a href="files/PIPELINE.zip" download
        style="background:#2f6b4f;color:#fff;padding:0.6rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;">
       Download pipeline guide — .zip
     </a>
   </div>
 
-  <p style="font-size:0.9rem;color:#5b6660;margin-top:1rem;margin-bottom:0;">
-    Both files are visible and downloadable to anyone — the password is required
-    to <em>open</em> them, not to find them. Email
-    <strong>setubazie@gmail.com</strong> to request it.
+  <p style="font-size:0.9rem;color:#5b6660;margin-top:1.2rem;margin-bottom:0;">
+    All 7 files are visible and downloadable to anyone — the password is required
+    to <em>open</em> each one, not to find it. Each sample's R1 and R2 reads are
+    bundled together in its zip, so one password unlocks both. Email
+    <strong>setubazie@gmail.com</strong> to request the password.
   </p>
 </div>
 ```

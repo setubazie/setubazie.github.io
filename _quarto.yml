@@ -10,13 +10,15 @@ website:
   open-graph: true
   page-navigation: false
   navbar:
-    left:
+    left:    
       - href: index.qmd
         text: Home
       - href: research.qmd
         text: Research
       - href: publications.qmd
         text: Publications
+      - href: training.qmd
+        text: Training
       - href: cv.qmd
         text: CV
     right:

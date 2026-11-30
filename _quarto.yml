@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Setu Bazie Tagele, Ph.D."
-  description: "Microbiome scientist and bioinformatician working on soil, plant, animal, and human microbiomes."
+  description: "Microbiome scientist working on soil, plant, animal, and human microbiomes."
   site-url: "https://setubazie.github.io"
   favicon: images/favicon.svg
   open-graph: true

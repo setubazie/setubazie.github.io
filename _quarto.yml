@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Setu Bazie Tagele, Ph.D."
+  description: "Microbiome scientist and bioinformatician working on soil, plant, animal, and human microbiomes."
+  site-url: "https://setubazie.github.io"
+  favicon: images/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/setubazie
+        aria-label: GitHub
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/   # TODO: your Google Scholar profile URL
+        aria-label: Google Scholar
+      - icon: envelope-fill
+        href: mailto:setubazie@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Setu Bazie Tagele"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    toc: false
+    smooth-scroll: true
+    lightbox: true
+    link-external-newwindow: true

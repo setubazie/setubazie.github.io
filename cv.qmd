@@ -1,0 +1,33 @@
+---
+title: "Curriculum Vitae"
+---
+
+<!-- Put your CV at files/CV_Setu_Tagele.pdf; the button and embedded viewer below will pick it up. -->
+
+[Download CV (PDF)](files/CV_Setu_Tagele.pdf){.btn .btn-primary}
+
+## At a glance
+
+**Research focus:** Soil and plant microbiomes, plant–microbe interactions, sustainable soil management, and microbiome bioinformatics across soil, plant, animal, and human systems.
+
+**Methods:** 16S rRNA amplicon sequencing · shotgun metagenomics · metagenome-assembled genomes (MAGs) · RNA-seq · DNA methylation analysis · microbial isolation and characterization · phylogenetics · microscopy
+
+**Computing:** R · Python · AWK/Bash · Linux & HPC · reproducible workflows
+
+## Education
+
+<!-- TODO -->
+- **Ph.D.**, *Field*, University, Year
+- **M.Sc.**, *Field*, University, Year
+- **B.Sc.**, *Field*, University, Year
+
+## Experience
+
+<!-- TODO -->
+- **Position**, Institution, Years
+
+```{=html}
+<object data="files/CV_Setu_Tagele.pdf" type="application/pdf" width="100%" height="900px" style="border:1px solid #e4e1d6;border-radius:8px;margin-top:1.5rem">
+  <p>Your browser can't display the PDF here. <a href="files/CV_Setu_Tagele.pdf">Download the CV</a>.</p>
+</object>
+```

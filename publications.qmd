@@ -1,0 +1,58 @@
+---
+title: "Publications"
+subtitle: "Selected peer-reviewed articles"
+---
+
+<!--
+To add a paper: copy one ::: {.pub} block and edit it. Put your name in [Tagele SB]{.me} to highlight it.
+For a full list, link your Google Scholar profile at the bottom of this page.
+-->
+
+## 2023
+
+::: {.pub}
+[Spinach (*Spinacia oleracea*) as green manure modifies the soil nutrients and microbiota structure for enhanced pepper productivity]{.pub-title}
+
+[Kim R-H, [Tagele SB]{.me}, Jeong M, Jung D-R, Lee D, Park T, Tino BF, Lim K, Kim MA, Park Y-J, Shin J-H · *Scientific Reports* 13, 4140 (2023)]{.pub-meta}
+
+[Spinach green manure improved soil nutrients and more than doubled pepper fruit yield compared with mustard or no amendment, while suppressing *Fusarium*.]{.pub-summary}
+
+[Paper](https://doi.org/10.1038/s41598-023-31204-8){.btn .btn-sm .btn-outline-primary}
+:::
+
+::: {.pub}
+[Soil amendment with cow dung modifies the soil nutrition and microbiota to reduce the ginseng replanting problem]{.pub-title}
+
+[[Tagele SB]{.me}, Kim R-H, Jeong M, Lim K, Jung D-R, Lee D, Kim W, Shin J-H · *Frontiers in Plant Science* 14, 1072216 (2023)]{.pub-meta}
+
+[Cow-dung amendment doubled ginseng seedling survival in replant soil and enriched beneficial microbes such as *Bacillus* and *Chaetomium*.]{.pub-summary}
+
+[Paper](https://doi.org/10.3389/fpls.2023.1072216){.btn .btn-sm .btn-outline-primary}
+:::
+
+## 2022
+
+::: {.pub}
+[An optimized biofumigant improves pepper yield without exerting detrimental effects on soil microbial diversity]{.pub-title}
+
+[[Tagele SB]{.me}, Kim R-H, Jeong M, Jung D-R, Lee D, Shin J-H · *Chemical and Biological Technologies in Agriculture* 9, 99 (2022)]{.pub-meta}
+
+[A 1% canola biofumigant increased microbial network complexity without lowering diversity, and improved soil nutrients, pepper yield, and weed suppression.]{.pub-summary}
+
+[Paper](https://doi.org/10.1186/s40538-022-00365-5){.btn .btn-sm .btn-outline-primary}
+:::
+
+## 2021
+
+::: {.pub}
+<!-- TODO: replace with the exact title and authors of this paper -->
+[Article in *Journal of Agricultural and Food Chemistry*]{.pub-title}
+
+[[Tagele SB]{.me} et al. · *Journal of Agricultural and Food Chemistry* (2021)]{.pub-meta}
+
+[Paper](https://doi.org/10.1021/acs.jafc.1c03776){.btn .btn-sm .btn-outline-primary}
+:::
+
+---
+
+For a complete and up-to-date list, see my [Google Scholar profile](https://scholar.google.com/). <!-- TODO: your profile URL -->

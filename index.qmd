@@ -1,0 +1,49 @@
+---
+title: "Setu Bazie Tagele, Ph.D."
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/setubazie
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/   # TODO: your profile URL
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/   # TODO: your profile URL
+    - icon: envelope-fill
+      text: Email
+      href: mailto:setubazie@gmail.com
+---
+
+::: {.lead-tagline}
+Microbiome scientist & bioinformatician
+:::
+
+I'm a microbiome scientist and bioinformatician exploring how microbial communities drive soil, plant, animal, and human health. My research spans biofumigation and sustainable soil management, beneficial and biocontrol microbes, fungal discovery, and phyllosphere microbiota transplantation. I combine wet-lab experiments with computational analysis to connect *who* is in a microbiome with *what* it does.
+
+## Expertise
+
+::: {.chips}
+- 16S rRNA amplicon sequencing
+- Shotgun metagenomics
+- Metagenome-assembled genomes (MAGs)
+- RNA-seq
+- DNA methylation
+- Soil & plant microbiomes
+- Animal & human microbiomes
+- R · Python · AWK
+- Reproducible pipelines
+:::
+
+## Research highlights
+
+- **Green manure & biofumigation:** spinach green manure gave more than double the pepper yield of mustard or unamended soil, while reshaping soil bacterial and fungal communities. [Read →](publications.qmd)
+- **Optimized biofumigation:** a 1% canola biofumigant boosted pepper yield and soil nutrients without reducing soil microbial diversity.
+- **Ginseng replanting:** cow-dung amendment doubled ginseng seedling survival in replant soil and enriched beneficial microbes such as *Bacillus* and *Chaetomium*.
+
+[Explore my research](research.qmd){.btn .btn-primary} [Publications](publications.qmd){.btn .btn-outline-primary}

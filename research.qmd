@@ -1,0 +1,113 @@
+---
+title: "Research"
+subtitle: "Microbial communities for healthier soils, plants, and hosts"
+---
+
+<!--
+HOW TO EDIT THIS PAGE
+- Replace each images/<project>-1.png and -2.png with your real figures (same file names, or change the paths below).
+- Click any figure on the live site to view it full-size.
+- Lines marked TODO need your own words: a 2–3 sentence summary of the question and the main finding.
+-->
+
+::: {.project}
+## Biofumigation & green manures
+
+::: {.tags}
+16S & ITS amplicon sequencing · soil chemistry · network analysis · structural equation modeling
+:::
+
+Long-term monocropping depletes soils and builds up pathogens. I study how plant-based soil treatments, such as biofumigants, green manures, and organic amendments, reshape the soil microbiome and restore crop productivity. Spinach green manure more than doubled pepper fruit yield compared with mustard or no amendment while suppressing *Fusarium*. A 1% canola biofumigant improved yield and soil nutrients without reducing microbial diversity, and cow-dung amendment doubled ginseng seedling survival in replant soil.
+
+::: {layout-ncol=2}
+![Differentially abundant taxa between amended and control soils.](images/biofumigation-1.png)
+
+![Structural equation model linking soil nutrition, microbiota, and yield.](images/biofumigation-2.png)
+:::
+
+[Related publications →](publications.qmd)
+:::
+
+::: {.project}
+## Beneficial microbes
+
+::: {.tags}
+Isolation & screening · phylogenetics · microscopy · plant assays
+:::
+
+I isolate and characterize microbes that promote plant growth and protect crops against disease, from screening in culture to microscopy, phylogenetic identification, and plant trials. <!-- TODO: add the organism(s), crop, and key finding -->
+
+::: {layout-ncol=2}
+![Antagonism assays against fungal pathogens.](images/beneficial-microbes-1.png)
+
+![Phylogenetic placement of isolates.](images/beneficial-microbes-2.png)
+:::
+:::
+
+::: {.project}
+## Fungal discovery
+
+::: {.tags}
+Morphology · multi-locus phylogeny · SEM
+:::
+
+Describing fungi that are new to science, combining colony and microscopic morphology with multi-locus phylogenetics. <!-- TODO: name the species/genera described and where they were found -->
+
+::: {layout-ncol=2}
+![Colony morphology on different media.](images/fungal-discovery-1.png)
+
+![Scanning electron micrographs.](images/fungal-discovery-2.png)
+:::
+:::
+
+::: {.project}
+## Phyllosphere microbiota transplantation
+
+::: {.tags}
+Leaf microbiome · amplicon sequencing · disease resistance
+:::
+
+Transferring leaf-surface (phyllosphere) microbial communities between plants to test whether a transplanted microbiome can improve plant health. <!-- TODO: crop, pathogen, and main result -->
+
+::: {layout-ncol=2}
+![Experimental design.](images/phyllosphere-1.png)
+
+![Community shifts after transplantation.](images/phyllosphere-2.png)
+:::
+:::
+
+::: {.project}
+## Carrot cavity spot
+
+::: {.tags}
+Soilborne disease · *Pythium* · soil microbiome
+:::
+
+Investigating the soil microbial factors behind cavity spot, a soilborne disease that lowers carrot quality. <!-- TODO: what you found -->
+
+::: {layout-ncol=2}
+![Cavity spot symptoms.](images/cavity-spot-1.png)
+
+![Microbial community comparison.](images/cavity-spot-2.png)
+:::
+:::
+
+::: {.project}
+## Species-specific primer design
+
+::: {.tags}
+Comparative genomics · qPCR · molecular diagnostics
+:::
+
+Designing species-specific primers for fast, accurate detection and quantification of target microbes. <!-- TODO: target organism and application -->
+:::
+
+::: {.project}
+## Contaminants of emerging concern & soybean nodulation
+
+::: {.tags}
+Rhizobia · symbiosis · environmental contaminants
+:::
+
+How contaminants of emerging concern (CECs) in soil and water affect the soybean–rhizobia symbiosis and nodule formation. <!-- TODO: which contaminants and key result -->
+:::

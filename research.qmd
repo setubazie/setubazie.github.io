@@ -5,7 +5,8 @@ subtitle: "Microbial communities for healthier soils, plants, and hosts"
 
 <!--
 HOW TO EDIT THIS PAGE
-- Replace each images/<project>-1.png and -2.png with your real figures (same file names, or change the paths below).
+- Each ![](images/...) line shows one figure. The file name must match the images folder exactly.
+- To add a caption, write it inside the [ ], e.g. ![SEM of hyphae on root surface](images/...)
 - Click any figure on the live site to view it full-size.
 - Lines marked TODO need your own words: a 2–3 sentence summary of the question and the main finding.
 -->
@@ -19,10 +20,12 @@ HOW TO EDIT THIS PAGE
 
 Long-term monocropping depletes soils and builds up pathogens. I study how plant-based soil treatments, such as biofumigants, green manures, and organic amendments, reshape the soil microbiome and restore crop productivity. Spinach green manure more than doubled pepper fruit yield compared with mustard or no amendment while suppressing *Fusarium*. A 1% canola biofumigant improved yield and soil nutrients without reducing microbial diversity, and cow-dung amendment doubled ginseng seedling survival in replant soil.
 
-::: {layout-ncol=2}
-![Differentially abundant taxa between amended and control soils.](images/biofumigation-1.png)
+::: {layout-ncol=3}
+![](images/biofumigation-1.png)
 
-![Structural equation model linking soil nutrition, microbiota, and yield.](images/biofumigation-2.png)
+![](images/biofumigation-2.png)
+
+![](images/biofumigation-3.png)
 :::
 
 [Related publications →](publications.qmd)
@@ -38,9 +41,13 @@ Isolation & screening · phylogenetics · microscopy · plant assays
 I isolate and characterize microbes that promote plant growth and protect crops against disease, from screening in culture to microscopy, phylogenetic identification, and plant trials. <!-- TODO: add the organism(s), crop, and key finding -->
 
 ::: {layout-ncol=2}
-![Antagonism assays against fungal pathogens.](images/beneficial-microbes-1.png)
+![](images/beneficial-microbes-1.png)
 
-![Phylogenetic placement of isolates.](images/beneficial-microbes-2.png)
+![](images/beneficial-microbes-2.png)
+
+![](images/beneficial-microbes-3.png)
+
+![](images/beneficial-microbes-4.png)
 :::
 :::
 
@@ -54,9 +61,9 @@ Morphology · multi-locus phylogeny · SEM
 Describing fungi that are new to science, combining colony and microscopic morphology with multi-locus phylogenetics. <!-- TODO: name the species/genera described and where they were found -->
 
 ::: {layout-ncol=2}
-![Colony morphology on different media.](images/fungal-discovery-1.png.png)
+![](images/fungal-discovery-1.png.png)
 
-![Scanning electron micrographs.](images/fungal-discovery-2.png.png)
+![](images/fungal-discovery-2.png.jpg)
 :::
 :::
 
@@ -70,9 +77,13 @@ Leaf microbiome · amplicon sequencing · disease resistance
 Transferring leaf-surface (phyllosphere) microbial communities between plants to test whether a transplanted microbiome can improve plant health. <!-- TODO: crop, pathogen, and main result -->
 
 ::: {layout-ncol=2}
-![Experimental design.](images/phyllosphere-1.png)
+![](images/phyllosphere-1.png)
 
-![Community shifts after transplantation.](images/phyllosphere-2.png)
+![](images/phyllosphere-2.png)
+
+![](images/phyllosphere-3.png)
+
+![](images/phyllosphere-4.png)
 :::
 :::
 
@@ -86,9 +97,13 @@ Soilborne disease · *Pythium* · soil microbiome
 Investigating the soil microbial factors behind cavity spot, a soilborne disease that lowers carrot quality. <!-- TODO: what you found -->
 
 ::: {layout-ncol=2}
-![Cavity spot symptoms.](images/cavity-spot-1.png)
+![](images/cavity-spot-1.jpg)
 
-![Microbial community comparison.](images/cavity-spot-2.png)
+![](images/cavity-spot-2.jpg)
+
+![](images/cavity-spot-3.jpg)
+
+![](images/cavity-spot-4.jpg)
 :::
 :::
 

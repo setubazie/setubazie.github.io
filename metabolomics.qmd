@@ -1,6 +1,6 @@
 ---
 title: "Metabolomics — Training"
-subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+
 ---
 
 <!--
@@ -16,7 +16,7 @@ HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
    spectral libraries, normalization, statistical/multivariate analysis).
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through a metabolomics training: a demo dataset, raw spectra, and the exact commands used to analyze them, step by step.
+I'm Setu Bazie Tagele, a Research Scientist at Prairie View A&M University. This page will walk through a metabolomics training: a demo dataset, raw spectra, and the exact commands used to analyze them, step by step.
 
 **This page is a placeholder.** Content is coming soon.
 

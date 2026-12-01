@@ -1,6 +1,6 @@
 ---
 title: "Setu Bazie Tagele, Ph.D."
-image: images/profile.jpg
+image: images/profile1.jpg
 about:
   template: trestles
   image-shape: round

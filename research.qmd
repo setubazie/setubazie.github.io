@@ -1,6 +1,6 @@
 ---
 title: "Research"
-subtitle: "Microbial communities for healthier soils, plants, and hosts"
+subtitle: "Microbiome for healthier soils, plants, and hosts"
 ---
 
 <!--
@@ -95,7 +95,7 @@ Leaf microbiome · amplicon sequencing · disease resistance · R/Python statist
 
 Transferring leaf-surface (phyllosphere) microbial communities between plants to test whether a transplanted microbiome can improve plant health. <!-- TODO: crop, pathogen, and main result -->
 
-::: {layout-ncol=2}
+::: {layout-ncol=3}
 ![](images/phyllosphere-1.png)
 
 ![](images/phyllosphere-2.png)
@@ -107,7 +107,7 @@ Transferring leaf-surface (phyllosphere) microbial communities between plants to
 :::
 
 ::: {.project}
-## Carrot cavity spot
+## Plant disease
 
 ::: {.tags}
 Soilborne disease · *Pythium* · soil microbiome · R/Python statistical analysis

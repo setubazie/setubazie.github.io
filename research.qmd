@@ -9,13 +9,32 @@ HOW TO EDIT THIS PAGE
 - To add a caption, write it inside the [ ], e.g. ![SEM of hyphae on root surface](images/...)
 - Click any figure on the live site to view it full-size.
 - Lines marked TODO need your own words: a 2–3 sentence summary of the question and the main finding.
+- The "Technical skills" block below lists everything across all your projects.
+  Edit the list in ::: {.chips} ... ::: if your skillset changes.
 -->
+
+## Technical skills
+
+::: {.chips}
+- 16S rRNA amplicon sequencing
+- ITS fungal amplicon sequencing
+- Shotgun metagenomics & MAGs
+- RNA-seq
+- DNA methylation
+- Proteomics
+- Metabolomics
+- Multi-omics integration
+- Phylogenetics & comparative genomics
+- qPCR & molecular diagnostics
+- R · Python · AWK
+- Reproducible bioinformatics pipelines
+:::
 
 ::: {.project}
 ## Biofumigation & green manures
 
 ::: {.tags}
-16S & ITS amplicon sequencing · soil chemistry · network analysis · structural equation modeling
+16S & ITS amplicon sequencing · soil chemistry · network analysis · structural equation modeling · R/Python statistical analysis
 :::
 
 Long-term monocropping depletes soils and builds up pathogens. I study how plant-based soil treatments, such as biofumigants, green manures, and organic amendments, reshape the soil microbiome and restore crop productivity. Spinach green manure more than doubled pepper fruit yield compared with mustard or no amendment while suppressing *Fusarium*. A 1% canola biofumigant improved yield and soil nutrients without reducing microbial diversity, and cow-dung amendment doubled ginseng seedling survival in replant soil.
@@ -35,7 +54,7 @@ Long-term monocropping depletes soils and builds up pathogens. I study how plant
 ## Beneficial microbes
 
 ::: {.tags}
-Isolation & screening · phylogenetics · microscopy · plant assays
+Isolation & screening · phylogenetics · microscopy · plant assays · R/Python statistical analysis
 :::
 
 I isolate and characterize microbes that promote plant growth and protect crops against disease, from screening in culture to microscopy, phylogenetic identification, and plant trials. <!-- TODO: add the organism(s), crop, and key finding -->
@@ -55,7 +74,7 @@ I isolate and characterize microbes that promote plant growth and protect crops 
 ## Fungal discovery
 
 ::: {.tags}
-Morphology · multi-locus phylogeny · SEM
+Morphology · multi-locus phylogeny · SEM · R/Python statistical analysis
 :::
 
 Describing fungi that are new to science, combining colony and microscopic morphology with multi-locus phylogenetics. <!-- TODO: name the species/genera described and where they were found -->
@@ -71,7 +90,7 @@ Describing fungi that are new to science, combining colony and microscopic morph
 ## Phyllosphere microbiota transplantation
 
 ::: {.tags}
-Leaf microbiome · amplicon sequencing · disease resistance
+Leaf microbiome · amplicon sequencing · disease resistance · R/Python statistical analysis
 :::
 
 Transferring leaf-surface (phyllosphere) microbial communities between plants to test whether a transplanted microbiome can improve plant health. <!-- TODO: crop, pathogen, and main result -->
@@ -91,7 +110,7 @@ Transferring leaf-surface (phyllosphere) microbial communities between plants to
 ## Carrot cavity spot
 
 ::: {.tags}
-Soilborne disease · *Pythium* · soil microbiome
+Soilborne disease · *Pythium* · soil microbiome · R/Python statistical analysis
 :::
 
 Investigating the soil microbial factors behind cavity spot, a soilborne disease that lowers carrot quality. <!-- TODO: what you found -->

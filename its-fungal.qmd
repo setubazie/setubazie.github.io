@@ -1,6 +1,6 @@
 ---
 title: "ITS Fungal Microbiome — Training"
-subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+
 ---
 
 <!--
@@ -16,7 +16,7 @@ HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
    UNITE classifier for fungal taxonomy, diversity analysis).
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through an ITS amplicon sequencing training for fungal microbiome profiling: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
+I'm Setu Bazie Tagele, a Research Scientist at Prairie View A&M University. This page will walk through an ITS amplicon sequencing training for fungal microbiome profiling: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
 
 **This page is a placeholder.** Content is coming soon.
 

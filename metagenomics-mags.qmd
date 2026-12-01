@@ -1,6 +1,6 @@
 ---
 title: "Shotgun Metagenomics & MAGs — Training"
-subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+
 ---
 
 <!--
@@ -17,7 +17,7 @@ HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
    functional annotation).
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through a shotgun metagenomics training: assembly, binning, and building metagenome-assembled genomes (MAGs), step by step.
+I'm Setu Bazie Tagele, a Research Specialist at Prairie View A&M University. This page will walk through a shotgun metagenomics training: assembly, binning, and building metagenome-assembled genomes (MAGs), step by step.
 
 **This page is a placeholder.** Content is coming soon.
 

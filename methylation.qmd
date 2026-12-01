@@ -1,6 +1,6 @@
 ---
 title: "DNA Methylation — Training"
-subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+
 ---
 
 <!--
@@ -16,7 +16,7 @@ HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
    calling, differential methylation analysis).
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through a DNA methylation (e.g., WGBS or RRBS) training: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
+I'm Setu Bazie Tagele, a Research Specialist at Prairie View A&M University. This page will walk through a DNA methylation (e.g., WGBS or RRBS) training: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
 
 **This page is a placeholder.** Content is coming soon.
 

@@ -1,6 +1,6 @@
 ---
 title: "RNA-seq — Training"
-subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+
 ---
 
 <!--
@@ -16,7 +16,7 @@ HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
    featureCounts/salmon, differential expression with DESeq2/edgeR).
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through an RNA-seq training: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
+I'm Setu Bazie Tagele, a Research Specialist at Prairie View A&M University. This page will walk through an RNA-seq training: a demo dataset, raw reads, and the exact commands used to analyze them, step by step.
 
 **This page is a placeholder.** Content is coming soon.
 

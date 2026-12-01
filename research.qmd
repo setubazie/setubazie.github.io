@@ -95,12 +95,8 @@ Leaf microbiome · amplicon sequencing · disease resistance · R/Python statist
 
 Transferring leaf-surface (phyllosphere) microbial communities between plants to test whether a transplanted microbiome can improve plant health. <!-- TODO: crop, pathogen, and main result -->
 
-::: {layout-ncol=3}
+::: {layout-ncol=2}
 ![](images/phyllosphere-1.png)
-
-![](images/phyllosphere-2.png)
-
-![](images/phyllosphere-3.png)
 
 ![](images/phyllosphere-4.png)
 :::
@@ -110,16 +106,12 @@ Transferring leaf-surface (phyllosphere) microbial communities between plants to
 ## Plant disease
 
 ::: {.tags}
-Soilborne disease · *Pythium* · soil microbiome · R/Python statistical analysis
+Soilborne disease · *Pythium* · soil microbiome · Biolog carbon-source utilization · R/Python statistical analysis
 :::
 
-Investigating the soil microbial factors behind cavity spot, a soilborne disease that lowers carrot quality. <!-- TODO: what you found -->
+I connect microbiome community structure to community-level function using Biolog plates with a range of carbon sources, linking which carbon substrates a soil's microbial community can use to its taxonomic composition and to disease incidence. <!-- TODO: what you found -->
 
 ::: {layout-ncol=2}
-![](images/cavity-spot-1.jpg)
-
-![](images/cavity-spot-2.jpg)
-
 ![](images/cavity-spot-3.jpg)
 
 ![](images/cavity-spot-4.jpg)
@@ -134,14 +126,11 @@ Comparative genomics · qPCR · molecular diagnostics
 :::
 
 Designing species-specific primers for fast, accurate detection and quantification of target microbes. <!-- TODO: target organism and application -->
+
+::: {layout-ncol=1}
+![](images/phyllosphere-2.png)
+
+![](images/phyllosphere-3.png)
+:::
 :::
 
-::: {.project}
-## Contaminants of emerging concern & soybean nodulation
-
-::: {.tags}
-Rhizobia · symbiosis · environmental contaminants
-:::
-
-How contaminants of emerging concern (CECs) in soil and water affect the soybean–rhizobia symbiosis and nodule formation. <!-- TODO: which contaminants and key result -->
-:::

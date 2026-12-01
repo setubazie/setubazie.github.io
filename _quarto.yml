@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Setu Bazie Tagele, Ph.D."
-  description: "Research Specialist at Prairie View A&M University, studying microbiomes across soil, plant, animal, and human systems. Expertise in 16S rRNA amplicon sequencing, ITS fungal profiling, shotgun metagenomics and MAGs, RNA-seq, DNA methylation, proteomics, metabolomics, and multi-omics integration."."
+  description: "Research Specialist at Prairie View A&M University, studying microbiomes across soil, plant, animal, and human systems. Expertise in 16S rRNA amplicon sequencing, ITS fungal profiling, shotgun metagenomics and MAGs, RNA-seq, DNA methylation, proteomics, metabolomics, and multi-omics integration."
   site-url: "https://setubazie.github.io"
   favicon: images/favicon.svg
   open-graph: true

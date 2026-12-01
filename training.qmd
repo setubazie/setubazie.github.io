@@ -13,7 +13,7 @@ HOW TO EDIT THIS PAGE
   and re-upload — nothing on this page needs to change.
 -->
 
-I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University, studying microbiomes across soil, plant, animal, and human systems. This page walks through a real 16S rRNA amplicon sequencing training: a demo dataset, raw reads, and the exact QIIME 2 commands used to analyze them, step by step.
+I'm Setu Bazie Tagele, a Research Specialist at Prairie View A&M University. This page walks through a real 16S rRNA amplicon sequencing training: a demo dataset, raw reads, and the exact QIIME 2 commands used to analyze them, step by step.
 
 ## About this dataset
 
@@ -30,7 +30,7 @@ I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M
 
 ## Getting the files
 
-The raw data and pipeline guide are packaged as **password-protected zip archives**. The password itself locks the files — not just this page — so they stay genuinely private even though the archives are hosted on a public site.
+The raw data and pipeline guide are packaged as **password-protected zip archives**. 
 
 To request the password, email **setubazie@gmail.com**. Once you have it, use the download buttons below, then enter that same password when your zip program asks for it.
 

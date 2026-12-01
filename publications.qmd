@@ -7,6 +7,62 @@ subtitle: "Selected peer-reviewed articles"
 To add a paper: copy one ::: {.pub} block and edit it. Put your name in [Tagele SB]{.me} to highlight it.
 For a full list, link your Google Scholar profile at the bottom of this page.
 -->
+## 2026
+
+::: {.pub}
+[Editorial: Harnessing genomics to revolutionize plant disease management and preservation of soil biodiversity]{.pub-title}
+
+[[Tagele SB]{.me},  Kassa A-S, Tilahun S,  Zegeye W-A · *Frontiers in Microbiology* 17, 1901274 (2026)]{.pub-meta}
+
+[As agriculture faces the challenges of climate change, resource limitations, and increasing global food demand, the integration of genomics, transcriptomics, and metagenomics will become increasingly important.]{.pub-summary}
+
+[Paper](https://doi.org/10.3389/fmicb.2026.1901274){.btn .btn-sm .btn-outline-primary}
+:::
+
+
+## 2025
+
+::: {.pub}
+[Application of a Synthetic Microbial Community to Enhance Pepper Resistance Against Phytophthora capsici(*Phytophthora capsici*)]{.pub-title}
+
+[Bashizi T-F, Kim M-J, Lim K, Lee G, [Tagele SB]{.me}, Shin J-H · *Plants * 14, 1625 (2025)]{.pub-meta}
+
+[Our SynCom approach demonstrates the effectiveness of microbial consortia in promoting the growth of pathogen-infected plants by reprogramming the microbial community in the rhizosphere.]{.pub-summary}
+
+[Paper](https://doi.org/10.3390/plants14111625){.btn .btn-sm .btn-outline-primary}
+:::
+
+::: {.pub}
+[A comparative study: impact of chemical and biological fungicides on soil bacterial communities]{.pub-title}
+
+[[Tagele SB]{.me}, Gachomo E-W· *Environmental Microbiome* 20, 44 (2025)]{.pub-meta}
+
+[this research highlights the distinct and time-dependent effects of biological and chemical fungicides on soil bacterial communities when applied at recommended doses.]{.pub-summary}
+
+[Paper](https://doi.org/10.1186/s40793-025-00713-6){.btn .btn-sm .btn-outline-primary}
+:::
+
+## 2024
+
+::: {.pub}
+[Evaluating the effects of mefenoxam on taxonomic and functional dynamics of nontarget fungal communities during carrot cultivation]{.pub-title}
+
+[[Tagele SB]{.me}, Gachomo E-W· *Scientific Reports* 14, 9867 (2024)]{.pub-meta}
+
+[The predicted ecological functions of fungal communities in all Pythium and mefenoxam treatments shifted, leading to a decrease in symbiotrophs and plant pathogen functional groups.]{.pub-summary}
+
+[Paper](https://doi.org/10.1038/s41598-024-59587-2){.btn .btn-sm .btn-outline-primary}
+:::
+
+::: {.pub}
+[Exploring the Effects of Trichoderma virens Biofungicide on Carrot Cavity Spot and Soil]{.pub-title}
+
+[[Tagele SB]{.me},  Gachomo E-W· *Phytobiomes Journal* 8, 540-555 (2024)]{.pub-meta}
+
+[The study sheds light on how complex interactions within soil fungal communities can be impacted by the application of beneficial/pathogenic microbes.]{.pub-summary}
+
+[Paper](https://doi.org/10.1094/PBIOMES-12-23-0135-R){.btn .btn-sm .btn-outline-primary}
+:::
 
 ## 2023
 

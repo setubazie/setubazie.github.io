@@ -11,7 +11,7 @@ about:
       href: https://github.com/setubazie
     - icon: mortarboard-fill
       text: Google Scholar
-      href: https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en: https://scholar.google.com/   # TODO: your profile URL
+      href: "https://scholar.google.com/citations?user=AbCdEfGhIjK&hl=en"
     - icon: journal-text
       text: ResearchGate
       href: https://www.researchgate.net/   # TODO: your profile URL

@@ -1,0 +1,48 @@
+---
+title: "Multi-omics Integration — Training"
+subtitle: "Placeholder page — fill in with a real dataset and pipeline guide"
+---
+
+<!--
+HOW TO FILL THIS IN (same pattern as training.qmd / 16S training):
+1. Replace the sample table below with your real samples.
+2. Package your raw/processed data (e.g., matched 16S + metabolomics +
+   RNA-seq tables) + pipeline guide as password-protected .zip files
+   (zip -e yourfile.zip ...), keeping each under 100MB.
+3. Put the zips in files/ in this repo.
+4. Replace the download buttons' hrefs below with the real filenames.
+5. Fill in the pipeline overview list with your actual workflow steps
+   (e.g., data harmonization, MixOmics/mixOmics or WGCNA-style network
+   integration, correlation/causal analysis across omics layers).
+-->
+
+I'm Setu Bazie Tagele, a Research Specialist in the CORE Lab at Prairie View A&M University. This page will walk through integrating multiple omics layers (e.g., microbiome, transcriptome, metabolome) into one analysis, step by step.
+
+**This page is a placeholder.** Content is coming soon.
+
+## About this dataset
+
+<!-- Replace with your real sample table -->
+
+| sample-id | Omics layers included | Replication |
+|---|---|---|
+| *TBD* | *TBD* | *TBD* |
+
+## Getting the files
+
+<!-- Replace with real password-protected download buttons once files are ready -->
+
+```{=html}
+<div style="background:#fbfaf6;border:1px solid #e4e1d6;border-radius:10px;padding:1.5rem 1.8rem;margin:1.5rem 0;">
+  <h3 style="margin-top:0;">Downloads</h3>
+  <p style="color:#5b6660;">Coming soon.</p>
+</div>
+```
+
+## Pipeline overview
+
+<!-- Replace with your real step list -->
+
+1. *TBD* (e.g., data harmonization, integration method, visualization)
+
+Email **setubazie@gmail.com** with questions.

@@ -17,8 +17,24 @@ website:
         text: Research
       - href: publications.qmd
         text: Publications
-      - href: training.qmd
-        text: Training
+      - text: Training
+        menu:
+          - href: training.qmd
+            text: "16S rRNA Amplicon"
+          - href: its-fungal.qmd
+            text: "ITS Fungal Microbiome"
+          - href: metagenomics-mags.qmd
+            text: "Shotgun Metagenomics & MAGs"
+          - href: methylation.qmd
+            text: "DNA Methylation"
+          - href: rnaseq.qmd
+            text: "RNA-seq"
+          - href: proteomics.qmd
+            text: "Proteomics"
+          - href: metabolomics.qmd
+            text: "Metabolomics"
+          - href: multiomics.qmd
+            text: "Multi-omics Integration"
       - href: cv.qmd
         text: CV
     right:
